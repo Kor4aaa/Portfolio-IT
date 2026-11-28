@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-27T15:10:14.881Z",
+  "updated": "2026-11-28T14:15:56.843Z",
   "count": 16,
   "items": [
+    {
+      "title": "Cyberattaques en série, les systèmes IT sous pression",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-es-systemes-it-sous-pression",
+      "date": "2026-11-27T15:24:08.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
     {
       "title": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
@@ -48,13 +55,6 @@
       "title": "Les lunettes Meta dans le viseur de la justice néerlandaise",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise",
       "date": "2026-11-26T16:18:59.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "RGPD : le registre allégé pour les entreprises de moins de 1 000 salariés",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/rgpd-le-registre-allege-pour-les-entreprises-de-moins-de-1-000-salaries",
-      "date": "2026-11-26T14:39:32.000Z",
       "source": "Le Monde Informatique",
       "theme": "Sécurité"
     },
