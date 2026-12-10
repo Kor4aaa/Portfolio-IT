@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-09T19:01:15.086Z",
+  "updated": "2026-12-10T20:56:45.002Z",
   "count": 16,
   "items": [
+    {
+      "title": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
+      "date": "2026-12-10T15:18:32.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
+      "date": "2026-12-10T06:42:44.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
     {
       "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
@@ -45,72 +59,58 @@
       "theme": "Sécurité"
     },
     {
-      "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
-      "date": "2026-12-07T13:18:58.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
-      "date": "2026-12-07T09:12:29.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Synology DSM (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
-      "date": "2026-12-04T00:00:00.000Z",
+      "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+      "date": "2026-12-08T00:00:00.000Z",
       "source": "CERT-FR · Avis",
       "theme": "Vulnérabilités"
     },
     {
-      "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
-      "date": "2026-12-04T00:00:00.000Z",
+      "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+      "date": "2026-12-08T00:00:00.000Z",
       "source": "CERT-FR · Avis",
       "theme": "Vulnérabilités"
     },
     {
-      "title": "Multiples vulnérabilités dans Synacor Zimbra Collaboration (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
-      "date": "2026-12-04T00:00:00.000Z",
+      "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+      "date": "2026-12-08T00:00:00.000Z",
       "source": "CERT-FR · Avis",
       "theme": "Vulnérabilités"
     },
     {
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
-      "date": "2026-12-04T00:00:00.000Z",
+      "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+      "date": "2026-12-08T00:00:00.000Z",
       "source": "CERT-FR · Avis",
       "theme": "Vulnérabilités"
     },
     {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
-      "date": "2026-12-04T00:00:00.000Z",
+      "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+      "date": "2026-12-08T00:00:00.000Z",
       "source": "CERT-FR · Avis",
       "theme": "Vulnérabilités"
     },
     {
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
-      "date": "2026-12-04T00:00:00.000Z",
+      "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+      "date": "2026-12-07T00:00:00.000Z",
       "source": "CERT-FR · Avis",
       "theme": "Vulnérabilités"
     },
     {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
-      "date": "2026-12-04T00:00:00.000Z",
+      "title": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+      "date": "2026-12-07T00:00:00.000Z",
       "source": "CERT-FR · Avis",
       "theme": "Vulnérabilités"
     },
     {
-      "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
-      "date": "2026-12-04T00:00:00.000Z",
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+      "date": "2026-12-07T00:00:00.000Z",
       "source": "CERT-FR · Avis",
       "theme": "Vulnérabilités"
     }
