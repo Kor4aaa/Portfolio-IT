@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-14T22:47:09.334Z",
+  "updated": "2026-12-16T01:16:49.852Z",
   "count": 16,
   "items": [
+    {
+      "title": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne",
+      "date": "2026-12-15T12:00:00.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "iLovePDF victime d'une fuite de données après une intrusion",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
+      "date": "2026-12-15T10:17:02.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "La cybersécurité reste un point faible des TPE-PME françaises",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
+      "date": "2026-12-15T09:24:39.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
     {
       "title": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
@@ -34,27 +55,6 @@
       "title": "Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
       "date": "2026-12-14T07:30:00.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension",
-      "date": "2026-12-14T07:15:00.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
-      "date": "2026-12-11T14:58:19.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
-      "date": "2026-12-11T13:52:02.000Z",
       "source": "Le Monde Informatique",
       "theme": "Sécurité"
     },
