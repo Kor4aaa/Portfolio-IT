@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-16T16:01:18.990Z",
+  "updated": "2026-12-17T11:43:31.175Z",
   "count": 16,
   "items": [
+    {
+      "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+      "date": "2026-12-17T10:55:11.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
+      "date": "2026-12-17T07:15:00.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
+      "date": "2026-12-17T07:00:00.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
     {
       "title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
@@ -38,48 +59,6 @@
       "theme": "Sécurité"
     },
     {
-      "title": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
-      "date": "2026-12-14T15:24:27.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
-      "date": "2026-12-14T14:44:55.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
-      "date": "2026-12-14T14:04:29.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "source": "CERT-FR · Avis",
-      "theme": "Vulnérabilités"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "source": "CERT-FR · Avis",
-      "theme": "Vulnérabilités"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-      "date": "2026-12-09T00:00:00.000Z",
-      "source": "CERT-FR · Avis",
-      "theme": "Vulnérabilités"
-    },
-    {
       "title": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
       "date": "2026-12-09T00:00:00.000Z",
@@ -104,6 +83,27 @@
       "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
       "date": "2026-12-09T00:00:00.000Z",
+      "source": "CERT-FR · Avis",
+      "theme": "Vulnérabilités"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+      "date": "2026-12-09T00:00:00.000Z",
+      "source": "CERT-FR · Avis",
+      "theme": "Vulnérabilités"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+      "date": "2026-12-09T00:00:00.000Z",
+      "source": "CERT-FR · Avis",
+      "theme": "Vulnérabilités"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+      "date": "2026-11-25T00:00:00.000Z",
       "source": "CERT-FR · Avis",
       "theme": "Vulnérabilités"
     },
