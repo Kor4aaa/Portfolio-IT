@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-20T10:52:49.955Z",
+  "updated": "2026-12-21T13:04:28.470Z",
   "count": 16,
   "items": [
+    {
+      "title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
+      "date": "2026-12-21T10:41:09.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "Microsoft avance de deux ans son calendrier post-quantique",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+      "date": "2026-12-21T08:05:01.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
     {
       "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
@@ -41,20 +55,6 @@
       "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
       "date": "2026-12-17T13:15:00.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
-      "date": "2026-12-17T12:30:00.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
-      "date": "2026-12-17T12:08:37.000Z",
       "source": "Le Monde Informatique",
       "theme": "Sécurité"
     },
