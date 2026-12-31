@@ -1,76 +1,62 @@
 {
-  "updated": "2026-12-30T12:53:48.364Z",
+  "updated": "2026-12-31T13:11:37.157Z",
   "count": 16,
   "items": [
+    {
+      "title": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
+      "date": "2026-12-31T12:45:00.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "Cryptographie post-quantique : Thales anticipe trois à quatre ans de renouvellement des HSM",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-thales-anticipe-trois-a-quatre-ans-de-renouvellement-des-hsm",
+      "date": "2026-12-31T12:01:20.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+      "date": "2026-12-31T08:07:28.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+      "date": "2026-12-31T07:45:00.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
+      "date": "2026-12-30T16:51:11.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
+      "date": "2026-12-30T14:23:34.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
+    {
+      "title": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+      "date": "2026-12-30T13:35:16.000Z",
+      "source": "Le Monde Informatique",
+      "theme": "Sécurité"
+    },
     {
       "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
       "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
       "date": "2026-12-30T11:53:13.000Z",
       "source": "Le Monde Informatique",
       "theme": "Sécurité"
-    },
-    {
-      "title": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
-      "date": "2026-12-30T09:53:43.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Google confirme le vol de code de deux modèles Gemini 4",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
-      "date": "2026-12-29T16:07:58.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
-      "date": "2026-12-29T14:56:49.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
-      "date": "2026-12-29T14:45:00.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
-      "date": "2026-12-29T14:00:00.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
-      "date": "2026-12-29T12:10:15.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
-      "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
-      "date": "2026-12-29T11:32:24.000Z",
-      "source": "Le Monde Informatique",
-      "theme": "Sécurité"
-    },
-    {
-      "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source": "CERT-FR · Avis",
-      "theme": "Vulnérabilités"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
-      "date": "2026-12-11T00:00:00.000Z",
-      "source": "CERT-FR · Avis",
-      "theme": "Vulnérabilités"
     },
     {
       "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
@@ -82,6 +68,20 @@
     {
       "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "CERT-FR · Avis",
+      "theme": "Vulnérabilités"
+    },
+    {
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "CERT-FR · Avis",
+      "theme": "Vulnérabilités"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
       "date": "2026-12-11T00:00:00.000Z",
       "source": "CERT-FR · Avis",
       "theme": "Vulnérabilités"
